@@ -12,6 +12,8 @@ public sealed class DocumentDecoder
     [
         new PdfContentDecoder(), new RtfContentDecoder(), new HtmlContentDecoder(),
         new JsonContentDecoder(), new TextContentDecoder(), new EmlContentDecoder(),
+        new WordContentDecoder(), new SpreadsheetContentDecoder(), new PresentationContentDecoder(),
+        new MsgContentDecoder(), new EpubContentDecoder(),
     ];
 
     public static DocumentDecoder Default { get; } = new();
