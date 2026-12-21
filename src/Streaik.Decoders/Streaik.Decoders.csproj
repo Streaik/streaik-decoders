@@ -10,7 +10,7 @@
   <ItemGroup>
     <PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
     <PackageReference Include="MimeKit" Version="5.1.1" />
-    <PackageReference Include="PdfPig" Version="0.1.17-alpha-202612130028-f438e" />
+    <PackageReference Include="PdfPig" Version="0.1.17-alpha-202612210020-7f8a4" />
     <PackageReference Include="RtfPipe" Version="2.0.7677.4303" />
     <None Include="../../README.md" Pack="true" PackagePath="/" />
   </ItemGroup>
